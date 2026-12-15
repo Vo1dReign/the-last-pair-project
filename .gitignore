@@ -1,0 +1,12 @@
+*
+!/.gitignore
+!/README.md
+!/Art/
+!/Art/Fourth Floor.blend
+!/Corridor/
+!/Corridor/project.godot
+!/Corridor/Corridor.tscn
+!/Corridor/Corridor.gd
+!/Corridor/Corridor.gd.uid
+!/Corridor/Hall.glb
+!/Corridor/Hall.glb.import
