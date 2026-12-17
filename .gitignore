@@ -10,3 +10,7 @@
 !/Corridor/Corridor.gd.uid
 !/Corridor/Hall.glb
 !/Corridor/Hall.glb.import
+!/Corridor/Hall_*.png
+!/Corridor/Hall_*.png.import
+!/Corridor/Tape.gdshader
+!/Corridor/Tape.gdshader.uid
